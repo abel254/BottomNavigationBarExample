@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Home"
+        android:id="@+id/home"
+        android:icon="@drawable/ic_home_24"/>
+    <item android:title="Hotel"
+        android:id="@+id/hotel"
+        android:icon="@drawable/ic_hotel_24"/>
+    <item android:title="Ticket"
+        android:id="@+id/ticket"
+        android:icon="@drawable/ic_ticket_24"/>
+    <item android:title="Map"
+        android:id="@+id/map"
+        android:icon="@drawable/ic_map_24"/>
+    <item android:title="Restaurants"
+        android:id="@+id/restaurants"
+        android:icon="@drawable/ic_restaurant_24"/>
+</menu>
